@@ -12,3 +12,5 @@ Geplannt sind folgende Menüpunkte:
 * Musik: Infos und Austausch über Musik
 * Forum: Hier können Beiträge zu den unterschiedlichsten Themen verfasst werden
 * Login: nach Login erscheint das User-Bild
+
+Außerdem sollen regelmäßig kleine Videos mit Neuigkeiten, Thematiken aus dem Forum und kleinen Storys erstellt werden.
