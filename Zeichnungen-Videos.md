@@ -1,0 +1,1 @@
+![](https://github.com/MarinaB86/Jamaika/blob/master/Zeichnungen%20Video/Hauptfiguren.jpg)
