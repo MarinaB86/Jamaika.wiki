@@ -11,6 +11,6 @@ Geplannt sind folgende Menüpunkte:
 * Gallerie: Es sollen die Unterpunkte Bilder und Videos erstellt werden. 
 * Musik: Infos und Austausch über Musik
 * Forum: Hier können Beiträge zu den unterschiedlichsten Themen verfasst werden
-* Login: nach Login erscheint das User-Bild
+* Login: nach Login erscheint das User-Bild mit einem Profil
 
 Außerdem sollen regelmäßig kleine Videos mit Neuigkeiten, Thematiken aus dem Forum und kleinen Storys erstellt werden.
